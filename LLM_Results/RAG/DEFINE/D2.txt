@@ -1,0 +1,1 @@
+Training volume in resistance training is calculated as the number of sets completed of each exercise performed times the number of repetitions completed in each set of all exercises performed times the resistance used.

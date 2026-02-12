@@ -1,0 +1,16 @@
+CrossFit programming refers to the structured and periodized training plans used in CrossFit, a high-intensity, functional fitness program. These programs are designed to improve overall fitness, increase strength, speed, agility, power, and endurance.
+
+A typical CrossFit program consists of:
+
+1. **Workouts (WODs)**: A series of exercises performed for a specific time or number of repetitions. WODs can include weightlifting, gymnastics, cardio, and other functional movements.
+2. **Periodization**: The division of training into distinct phases or periods, each with its own focus and goals. This allows for progressive overload, recovery, and adaptation to changing demands.
+3. **Variety and unpredictability**: CrossFit programs often incorporate a mix of exercises, modalities (e.g., weightlifting, gymnastics, cardio), and rep schemes to keep training interesting and challenging.
+4. **Progressive overload**: Gradually increasing the intensity or volume of workouts over time to continue making gains in strength, speed, and endurance.
+5. **Functional movements**: Exercises that mimic real-life activities, such as squats, deadlifts, push-ups, pull-ups, and running.
+
+CrossFit programming is often designed by certified CrossFit coaches or trainers using the following frameworks:
+
+1. **CrossFit Level 1 (CF-L1)**: A certification program for coaches that provides a foundation in CrossFit methodology.
+2. **CrossFit Programming Guidelines**: A set of guidelines for creating effective, safe, and scalable workouts.
+
+The goal of CrossFit programming is to provide a well-structured training plan that helps individuals achieve their fitness goals while minimizing the risk of injury or burnout.

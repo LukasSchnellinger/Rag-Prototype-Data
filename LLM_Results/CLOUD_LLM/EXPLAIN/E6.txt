@@ -1,0 +1,54 @@
+Resistance training stimulates Muscle Protein Synthesis (MPS) through a complex cascade of mechanical, chemical, and hormonal signals. Essentially, lifting weights acts as a "stressor" that signals the body that its current muscle mass is inadequate for the environment, triggering an adaptive building phase.
+
+The process follows a logical path from the gym floor to the cellular level:
+
+1. Mechanical Transduction (The Physical Trigger)
+The process begins with mechanoreceptors located in the muscle cell membranes. When you lift a heavy weight, these receptors detect the physical stretching and tension placed on the muscle fibers.
+
+They convert this mechanical energy into chemical signals. This is why Mechanical Tension (lifting heavy or close to failure) is the most important factor in growth; without the physical pull on the fibers, the chemical "building" signal is never sent.
+
+2. The mTOR Signaling Pathway (The Master Switch)
+The most critical chemical signal triggered by resistance training is the activation of a protein called mTOR (mammalian target of rapamycin).
+
+Think of mTOR as the "General Contractor" of the muscle cell. Once activated by mechanical tension, it moves into the cell nucleus and "switches on" the machinery required to create new proteins. It increases the activity of ribosomes, which are the cellular workstations where amino acids are assembled into new muscle tissue.
++1
+
+3. Metabolic Stress and Cell Swelling
+While tension is the primary driver, the "pump" you feel during high-rep training also plays a role.
+
+Metabolite Accumulation: The buildup of lactate and hydrogen ions creates an acidic environment that can trigger local growth factors.
+
+Cell Swelling: As blood engorges the muscle, the pressure against the cell walls is perceived by the cell as a threat to its structural integrity. To reinforce itself, the cell increases MPS.
+
+4. The Role of Satellite Cells (The Repair Crew)
+Resistance training often causes microscopic damage to muscle fibers. This damage activates Satellite Cells, which are essentially muscle stem cells that sit on the outside of the fibers.
+
+Once "woken up" by the stress of training:
+
+They multiply and move to the site of the damage.
+
+They fuse with the existing muscle fibers.
+
+They donate their nuclei to the fiber.
+
+Since the nucleus is the control center for protein synthesis, having more nuclei (myonuclei) increases the muscle's long-term capacity to synthesize protein and grow larger.
+
+5. The "Anabolic Window" of Synthesis
+After a single session of resistance training, the rate of MPS begins to rise within 2 to 4 hours.
+
+The Peak: Synthesis usually peaks around 24 hours post-exercise.
+
+The Duration: It can remain elevated for anywhere from 36 to 72 hours, depending on the intensity of the workout and the experience level of the lifter.
+
+Important Note: While training "flips the switch" for MPS, the process cannot actually build new tissue without Amino Acids. This is why consuming protein following training is vital; training provides the instruction to build, but nutrition provides the bricks.
+
+Summary of the Cascade
+Lift Weight: Mechanoreceptors detect tension.
+
+Signal Sent: mTOR is activated.
+
+DNA Read: Ribosomes begin translating genetic code into protein instructions.
+
+Muscle Built: Amino acids are linked together to form new contractile proteins (actin and myosin).
+
+Would you like me to explain how your "training age" (how long you've been lifting) changes how long this protein synthesis window stays open?

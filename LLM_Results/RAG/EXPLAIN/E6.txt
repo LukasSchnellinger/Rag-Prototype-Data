@@ -1,0 +1,8 @@
+Resistance training (RT) stimulates muscle protein synthesis through several mechanisms:
+
+1. **Activation of myofibrillar protein synthesis**: RT activates the production of new myofibrillar proteins, which are essential for muscle growth and repair.
+2. **Increased delivery of amino acids**: RT facilitates the transport of amino acids into the muscle, making them available for protein synthesis.
+3. **Priming the translational machinery**: RT primes the muscle cell's translational machinery, allowing it to respond more efficiently to amino acid availability.
+4. **Stimulation of MPS by amino acid availability**: The post-exercise stimulation of muscle protein synthesis is primarily related to substrate (amino acid) availability.
+
+Overall, resistance training creates an environment that promotes muscle protein synthesis, making it an effective way to stimulate muscle growth and repair.

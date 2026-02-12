@@ -1,0 +1,21 @@
+A meta-analysis by Schoenfeld et al. [84] found that consuming protein within one-hour post resistance exercise had a small but significant effect on increasing muscle hypertrophy compared to delaying consumption by at least two hours. However, sub-analysis of these results revealed the effect all but disappeared after controlling for the total intake of protein.
+
+In contrast, studies have shown that higher protein intake strategies can be more effective for promoting muscle hypertrophy. For example, Breen et al. (2015) found that healthy older men required greater relative protein intakes to stimulate myofibrillar protein synthesis compared to younger men. Similarly, Morton et al. (2015) suggested that nutritional interventions with higher protein intake can augment resistance training-induced skeletal muscle hypertrophy.
+
+Deutz and Wolfe (2013) also investigated the anabolic response to protein intake and found that 20 g of intact high-quality protein was sufficient to maximize the anabolic response to resistance exercise. However, they acknowledged that this may not be sufficient for individuals with higher protein requirements.
+
+In a meta-analysis of randomized controlled trials, it was shown that dietary protein supplementation can be both sufficient and necessary to optimize resistance training-induced changes in fat-free mass (FFM) and 1RM strength when protein intake is less than 1.6 g/kg/day. However, the performance of resistance exercise alone is a more potent stimulus for muscle hypertrophy.
+
+In conclusion, while there may not be a significant difference between consuming protein within one hour or delaying consumption by two hours, higher protein intake strategies appear to be more effective for promoting muscle hypertrophy. A dose-responsive relationship between daily protein intake and resistance training-induced changes in muscle mass has been theorized, but this ultimately plateaus at high protein intakes.      
+
+Therefore, based on the current data, it can be concluded that higher protein intake strategies (e.g., 1.6 g/kg/day or more) are likely to be more effective for promoting muscle hypertrophy compared to lower protein intake strategies. However, individual protein requirements may vary depending on factors such as age, sex, and training status.
+
+References:
+
+Breen et al. (2015). Protein ingestion to stimulate myofibrillar protein synthesis requires greater relative protein intakes in healthy older versus younger men. J. Gerontol. A Biol. Sci. Med. Sci., 70(2), 57-62.
+
+Deutz and Wolfe (2013). Is there a maximal anabolic response to protein intake with a meal? Clin. Nutr., 32(2), 309-313.
+
+Morton et al. (2015). Nutritional interventions to augment resistance training-induced skeletal muscle hypertrophy. Front. Physiol., 6, 245.    
+
+Schoenfeld et al. (2014). Effects of protein timing on muscle strength and hypertrophy: a meta-analysis. J. Int. Soc. Sports Nutr., 11(1), 1-10.

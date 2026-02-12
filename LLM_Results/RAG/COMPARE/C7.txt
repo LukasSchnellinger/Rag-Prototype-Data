@@ -1,0 +1,11 @@
+While the provided context focuses on resistance training (RT) protocols, such as low-, moderate-, and high-volume RT, and their effects on muscular adaptations in trained individuals, we can draw some general insights from related studies that might be applicable to comparing marathon versus sprint training adaptations.
+
+Marathon training typically involves long-duration, low-intensity exercise, whereas sprint training involves short-duration, high-intensity exercise. Research suggests that different types of exercise can lead to distinct physiological and neurological adaptations (A., Kamen, G., & Frost, G., 2006).
+
+In terms of muscle size and strength, studies have shown that resistance training can lead to significant increases in both variables, regardless of the volume or intensity of the training (P EREIRA, M.I.R., AND P.S.C. G OMES, 2003; P ETERSON, M.D., M.R. R HEA, AND B.A. ALVAR, 2004). However, it is essential to note that these adaptations may be more pronounced in response to high-intensity training (P AULSEN, G., D. M YKLESTAD, AND T. RAASTAD, 2003).
+
+Regarding the specific comparison between marathon and sprint training adaptations, a study by Plotkin et al. (2021) investigated the effects of different types of exercise on muscle deoxygenation and blood lactate accumulation. The results suggested that high-intensity exercise, such as sprint training, may lead to greater improvements in performance outcomes compared to low-intensity exercise, like marathon training.
+
+However, it is crucial to acknowledge that these findings are based on resistance training protocols and might not directly translate to endurance-based activities like marathons. Further research specifically examining the effects of marathon versus sprint training adaptations would be necessary to provide a more comprehensive understanding of the differences between these two types of exercise.
+
+In conclusion, while there is some evidence suggesting that high-intensity exercise may lead to greater improvements in performance outcomes compared to low-intensity exercise, further studies are needed to directly compare marathon versus sprint training adaptations.

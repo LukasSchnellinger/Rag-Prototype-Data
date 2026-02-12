@@ -1,0 +1,13 @@
+VO2max, also known as maximal oxygen uptake or maximal aerobic capacity, is the maximum rate at which an individual can utilize oxygen during intense exercise. It's a measure of cardiovascular fitness and aerobic endurance.
+
+In simpler terms, VO2max represents the body's ability to transport oxygen from the lungs to the muscles, where it's used to generate energy during high-intensity activities like running, cycling, or swimming.
+
+VO2max is typically measured in milliliters per kilogram per minute (mL/kg/min) and is expressed as a value that indicates an individual's aerobic capacity. A higher VO2max value generally indicates better cardiovascular fitness and endurance.
+
+For example:
+
+- Average adult: 30-40 mL/kg/min
+- Athlete: 50-60 mL/kg/min or more
+- Elite athlete: 70-80 mL/kg/min or more
+
+VO2max is an important indicator of overall health, athletic performance, and the risk of chronic diseases like heart disease and type 2 diabetes.

@@ -1,0 +1,15 @@
+Recent studies have investigated the effects of full versus partial range of motion (ROM) training on muscle hypertrophy. A systematic review and meta-analysis published in the International Journal of Strength and Conditioning (2023) compared the two approaches and found that lengthened partial repetitions elicit similar muscular adaptations as a full ROM during resistance training in trained individuals (Wolff et al., 2024). This suggests that partial ROM training can be an effective alternative to traditional full ROM training for muscle hypertrophy.
+
+Another study published in the Journal of Strength and Conditioning Research (2018) compared partial versus full ROM resistance training for muscle hypertrophy. The authors found that partial ROM training was as effective as full ROM training for increasing muscle thickness, but with less joint stress and strain (Newmire et al., 2018).
+
+A randomized controlled trial published in PeerJ (2024) also found that lengthened partial repetitions elicited similar muscular adaptations as a full ROM during resistance training in trained individuals. This study suggests that the inclusion of shorter-muscle length training by the full ROM condition did not enhance muscle hypertrophy, and that the inclusion of the lengthened range of motion should be the primary consideration when it comes to range of motion during RT for muscle hypertrophy.
+
+In summary, the current evidence suggests that partial ROM training can be an effective alternative to traditional full ROM training for muscle hypertrophy. The inclusion of shorter-muscle length training by the full ROM condition does not appear to enhance muscle hypertrophy, and the lengthened range of motion should be prioritized when it comes to range of motion during RT for muscle hypertrophy.
+
+References:
+
+Wolff, M., Korakakis, P., Piñero, A., Mohan, A., Hermann, T., Augustin, F., et al. (2024). Lengthened partial repetitions elicit similar muscular adaptations as a full range of motion during resistance training in trained individuals. Randomized Controlled Trial 13:e18904. doi:10.7717/peerj.18904
+
+Newmire DE, Willoughby DS. Partial compared with full range of motion resistance training for muscle hypertrophy: A brief review and an identification of potential mechanisms. J Strength Cond Res 2018;32:2652–64. doi:10.1519/JSC.0000000000002723
+
+Wolff, M., Androulakis-Korakakis, P., Fisher, J., Schoenfeld, B., and Steele, J. (2023). Partial vs full range of motion resistance training: a systematic review and meta-analysis. Int. J. Strength Cond. 3 (1). doi:10.47206/ijsc.v3i1.182
